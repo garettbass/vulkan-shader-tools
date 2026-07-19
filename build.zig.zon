@@ -1,0 +1,16 @@
+.{
+    .name = .vulkan_shader_tools,
+    // Version string mirrors the Vulkan SDK release these binaries were
+    // extracted from -- bump it (and re-extract) when upgrading.
+    .version = "1.4.321",
+    .fingerprint = 0xb103ce6c10eab930,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "macos",
+        "windows",
+        "include",
+    },
+}
